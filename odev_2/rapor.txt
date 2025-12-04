@@ -1,0 +1,18 @@
+SIRALAMA ALGORTIMALARI KARŞILAŞTIRMA RAPORU
+=========================================
+
+Asıl Liste: [34, 12, 5, 78, 1, 9, 55, 27]
+
+---- BUBBLE SORT ----
+Sıralı Liste: [1, 5, 9, 12, 27, 34, 55, 78]
+Adım Sayısı: 28
+Geçen Süre: 0.00001979 saniye
+
+---- SELECTION SORT ----
+Sıralı Liste: [1, 5, 9, 12, 27, 34, 55, 78]
+Adım Sayısı: 28
+Geçen Süre: 0.00000906 saniye
+
+==== KARŞILAŞTIRMA ====
+Bubble Sort daha hızlı mı? : False
+Selection Sort daha az adım attı mı? : False

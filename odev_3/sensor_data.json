@@ -1,0 +1,28 @@
+{
+    "sensors": [
+        {
+            "id": 1,
+            "type": "gps",
+            "status": "active",
+            "value": "41.123, 29.456"
+        },
+        {
+            "id": 2,
+            "type": "imu",
+            "status": "active",
+            "value": "pitch:1 roll:2 yaw:3"
+        },
+        {
+            "id": 3,
+            "type": "lidar",
+            "status": "inactive",
+            "value": "none"
+        },
+        {
+            "id": 11,
+            "type": "kamera",
+            "status": "active",
+            "value": "15"
+        }
+    ]
+}
