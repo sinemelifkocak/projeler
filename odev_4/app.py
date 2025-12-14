@@ -28,7 +28,7 @@ class MainWindow(QWidget):
     def __init__(self):
         super().__init__()
 
-        self.setWindowTitle("Uçuş Logu Sorgulama")
+        self.setWindowTitle("aaaaaaaaaaaaaaaaaaaa")
 
         layout = QVBoxLayout()
 
