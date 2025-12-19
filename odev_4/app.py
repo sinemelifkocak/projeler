@@ -28,7 +28,7 @@ class MainWindow(QWidget):
     def __init__(self):
         super().__init__()
 
-        self.setWindowTitle("aaaaaaaaaaaaaaaaaaaa")
+        self.setWindowTitle("Uçuş Verisi Görüntüleyici")
 
         layout = QVBoxLayout()
 
